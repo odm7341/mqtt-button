@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../8266MqttSwitch"
+		},
+		{
+			"name": "mqttSwitch",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"python-envs.pythonProjects": [
+			{
+				"path": "mqttSwitch_project",
+				"envManager": "ms-python.python:venv",
+				"packageManager": "ms-python.python:pip"
+			}
+		]
+	}
+}
